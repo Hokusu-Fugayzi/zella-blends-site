@@ -86,6 +86,18 @@ const PRODUCTS = {
     desc: "Spiced Fir Spray \u2014 2 oz.",
     sizes: [{ label: "2oz Spray", price: 18 }]
   },
+  "i-smell-snow": {
+    name: "I Smell Snow", series: "Seasonal", img: "images/i-smell-snow.jpg",
+    blend: "First Snowfall",
+    desc: "I Smell Snow \u2014 a winter roller blend for the hush just before the first flakes fall. Small-batch and hand-labeled for the season.",
+    sizes: [{ label: "8ml Roller", price: 39 }, { label: "10ml Roller", price: 49 }]
+  },
+  "i-smell-snow-spray": {
+    name: "I Smell Snow Spray", series: "Seasonal", img: "images/i-smell-snow-spray.jpg",
+    blend: "First Snowfall",
+    desc: "I Smell Snow Spray \u2014 a 2 oz room, body, and linen spray for the season.",
+    sizes: [{ label: "2oz Spray", price: 18 }]
+  },
   experience: {
     name: "The Zella Experience", series: "Create", img: "images/zella-experience.jpg",
     blend: "In Person, By Appointment",
