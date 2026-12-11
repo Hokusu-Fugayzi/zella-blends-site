@@ -1,7 +1,7 @@
 // Static file server for the site, plus the /api/* endpoints (Square
 // checkout + catalog, the Create wizard, Square webhooks).
 import { createServer } from "node:http";
-import { stat } from "node:fs/promises";
+import { stat, readFile } from "node:fs/promises";
 import { createReadStream } from "node:fs";
 import { join, normalize, extname, resolve } from "node:path";
 
@@ -9,6 +9,9 @@ import catalogHandler from "./netlify/functions/catalog.js";
 import checkoutHandler from "./netlify/functions/checkout.js";
 import recommendHandler from "./netlify/functions/recommend.js";
 import webhookHandler from "./netlify/functions/webhooks-square.js";
+import { getCatalog } from "./lib/catalog.js";
+import { handleImage, prewarmImages } from "./lib/images.js";
+import { renderPage } from "./lib/render.js";
 
 const ROOT = resolve(import.meta.dirname);
 
@@ -21,7 +24,7 @@ const API = {
 
 // Paths under ROOT that are never served as static files.
 const PRIVATE = [
-  "/lib", "/netlify", "/scripts", "/node_modules", "/server.js",
+  "/lib", "/netlify", "/scripts", "/test", "/node_modules", "/server.js",
   "/package.json", "/package-lock.json", "/Dockerfile", "/fly.toml",
   "/netlify.toml",
 ];
@@ -101,6 +104,11 @@ const server = createServer(async (req, res) => {
       return await handleApi(req, res, url, pathname);
     }
 
+    // Product photos, resized from the originals held in Square.
+    if (pathname.startsWith("/img/")) {
+      return await handleImage(req, res, url);
+    }
+
     // Never serve server-side source, config or dotfiles.
     if (
       pathname.split("/").some((part) => part.startsWith(".")) ||
@@ -134,6 +142,22 @@ const server = createServer(async (req, res) => {
       : filePath;
     const size = info.isDirectory() ? (await stat(finalPath)).size : info.size;
     const type = MIME[extname(finalPath).toLowerCase()] || "application/octet-stream";
+
+    // Pages are templates: the shop grid, product data and counts are filled
+    // in from the live Square catalog on the way out.
+    if (type.startsWith("text/html")) {
+      let html = await readFile(finalPath, "utf8");
+      if (html.includes("<!--zella:")) {
+        html = renderPage(html, await getCatalog(), url);
+      }
+      const body = Buffer.from(html);
+      res.writeHead(200, {
+        "Content-Type": type,
+        "Content-Length": body.length,
+        "Cache-Control": "no-cache",
+      });
+      return res.end(req.method === "HEAD" ? undefined : body);
+    }
 
     // Byte-range support. Safari will not play a <video> at all unless the
     // server answers its probe request with a 206 — without this the hero
@@ -188,4 +212,6 @@ const server = createServer(async (req, res) => {
 
 server.listen(PORT, "0.0.0.0", () => {
   console.log(`zella-blends listening on http://0.0.0.0:${PORT}`);
+  // Load the catalog and resize the shop photos before the first visitor.
+  getCatalog().then(prewarmImages).catch((err) => console.error("startup catalog:", err.message));
 });

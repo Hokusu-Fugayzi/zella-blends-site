@@ -1648,3 +1648,16 @@ body.home .announce { flex: 0 0 auto; }
   .added-box .checkout-btn, .added-keep { padding: 1.25rem; }
   .added-view { padding: 0.8rem; margin-top: 0.5rem; }
 }
+
+/* ---- Sold out (stock comes from Square) -------------------------------- */
+.product-card.sold-out .img-wrap img,
+.product-card.sold-out .plate { opacity: 0.55; }
+.product-card.sold-out .price { color: var(--ink-mute); }
+.size-option.sold-out { color: var(--ink-mute); border-style: dashed; }
+.size-option.sold-out.selected { background: transparent; color: var(--ink-mute); border-color: var(--ink-mute); }
+.btn.solid:disabled,
+.btn.solid:disabled:hover,
+.pdp-bar-btn:disabled {
+  background: transparent; color: var(--ink-mute);
+  border-color: var(--line); cursor: not-allowed;
+}

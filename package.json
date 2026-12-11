@@ -7,10 +7,13 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.30.0"
+    "@anthropic-ai/sdk": "^0.30.0",
+    "sharp": "^0.33.5"
   },
   "scripts": {
     "start": "node server.js",
-    "dev": "node --env-file=.env server.js"
+    "dev": "node --env-file=.env server.js",
+    "test": "node --test test/*.test.mjs",
+    "snapshot": "node --env-file=.env scripts/snapshot-catalog.mjs"
   }
 }

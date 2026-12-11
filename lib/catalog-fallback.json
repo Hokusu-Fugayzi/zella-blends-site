@@ -1,0 +1,515 @@
+{
+  "products": [
+    {
+      "id": "earth",
+      "name": "Earth Blend",
+      "cardName": "Earth",
+      "series": "Elemental Series",
+      "seriesKey": "elemental",
+      "blend": "Grounding Blend",
+      "desc": "A grounding fusion of nature's finest essences. Immerse yourself in the rich, earthly scents of sandalwood, patchouli, cedarwood, and vanilla essential oils with the warm, clean base of amber carrier oil. This proprietary blend is meticulously crafted to evoke the stability and strength of the earth element, offering a serene and balanced aromatic experience. Perfect for those seeking grounding energy, meditation, or simply a moment of tranquility in the midst of life's whirlwind. Embrace the grounding power of nature with the Earth Blend.",
+      "blurb": "A grounding fusion of nature’s finest essences.",
+      "notes": "sandalwood · patchouli · cedarwood · vanilla",
+      "badge": null,
+      "plate": null,
+      "img": "/img/NNKEX7E76TKECSAUNKGVKJHL?w=1200",
+      "thumb": "/img/NNKEX7E76TKECSAUNKGVKJHL?w=640",
+      "sizes": [
+        {
+          "vid": "63NAN4YZWRUGQR3SUDR6C2T4",
+          "label": "8ml Roller",
+          "price": 39,
+          "soldOut": false
+        },
+        {
+          "vid": "NUAIPXWWIALCM5ZLEU6OS5ZE",
+          "label": "10ml Roller",
+          "price": 49,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "water",
+      "name": "Water Blend",
+      "cardName": "Water",
+      "series": "Elemental Series",
+      "seriesKey": "elemental",
+      "blend": "Flowing Blend",
+      "desc": "Dive into tranquility with Zella's Water Blend – a captivating fusion of soothing scents inspired by the fluidity of the water element. Immerse yourself in the gentle embrace of lotus, violet, sea salt, orange, bergamot, sandalwood, and coconut essential oils with the warm, clean base of amber carrier oil. This carefully curated blend is designed to evoke a sense of enlightenment, introspection, and emotional balance. Experience the serene and renewing essence of water. Transform your space into a peaceful aromatic oasis and let the waves of peace wash over you.",
+      "blurb": "A captivating fusion of soothing scents inspired by the fluidity of the water element.",
+      "notes": "lotus · violet · sea salt · orange · bergamot · coconut",
+      "badge": null,
+      "plate": null,
+      "img": "/img/HZQOVVJ4OXY5B7CDAEUKCLXO?w=1200",
+      "thumb": "/img/HZQOVVJ4OXY5B7CDAEUKCLXO?w=640",
+      "sizes": [
+        {
+          "vid": "I3NGPLXUP46VF5PGISVHRQFT",
+          "label": "8ml Roller",
+          "price": 39,
+          "soldOut": false
+        },
+        {
+          "vid": "NUKBCXPZWSHAGNC5W6RGLKQL",
+          "label": "10ml Roller",
+          "price": 49,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "fire",
+      "name": "Fire Blend",
+      "cardName": "Fire",
+      "series": "Elemental Series",
+      "seriesKey": "elemental",
+      "blend": "Igniting Blend",
+      "desc": "A spicy fusion of energizing scents that embody the passionate, joyful spirt of fire. Wrap yourself in the cozy aroma of cinnamon, bergamot, peppermint, all spice, and vibrant citrus essential oils with a warm, clean base of amber carrier oil. Ignite your senses and embrace your elemental power with this carefully crafted blend, designed to kindle passion and vitality.",
+      "blurb": "A spicy fusion of energizing scents that embody the passionate, joyful spirit of fire.",
+      "notes": "cinnamon · bergamot · peppermint · allspice · citrus",
+      "badge": null,
+      "plate": null,
+      "img": "/img/YG2HA7KOMRUFMM7VVZQOCZ7W?w=1200",
+      "thumb": "/img/YG2HA7KOMRUFMM7VVZQOCZ7W?w=640",
+      "sizes": [
+        {
+          "vid": "ONZMNUBZWQP34GUIRWYNXZ2J",
+          "label": "8ml Roller",
+          "price": 39,
+          "soldOut": false
+        },
+        {
+          "vid": "S3W6FR5TLNOFQ4MKW6JHIF7Z",
+          "label": "10ml Roller",
+          "price": 49,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "air",
+      "name": "Air Blend",
+      "cardName": "Air",
+      "series": "Elemental Series",
+      "seriesKey": "elemental",
+      "blend": "Liberating Blend",
+      "desc": "A breath of fresh air in every drop. Elevate your senses with this carefully crafted fusion of eucalyptus, lavender, violet, lemon, neroli, ylang ylang, and spearmint essential oils with a warm, clean base of amber carrier oil. Zella's proprietary blend captures the essence of the air element, creating an atmosphere of clarity, inspiration, and lightness. Perfect for moments of meditation, creative endeavors, or whenever you crave a revitalizing burst of freshness. Immerse yourself in the airy symphony of the Air Blend, and let the winds of positive energy carry you to new heights.",
+      "blurb": "A breath of fresh air in every drop.",
+      "notes": "eucalyptus · lavender · violet · lemon · neroli · spearmint",
+      "badge": null,
+      "plate": null,
+      "img": "/img/4ENO5YVIQJU2C7H5BRSOPHLD?w=1200",
+      "thumb": "/img/4ENO5YVIQJU2C7H5BRSOPHLD?w=640",
+      "sizes": [
+        {
+          "vid": "KYRZH4MBJBJSHLHONNOV3PU5",
+          "label": "8ml Roller",
+          "price": 39,
+          "soldOut": false
+        },
+        {
+          "vid": "UGDVCBSTZ5GMEYQYG6RFEMBL",
+          "label": "10ml Roller",
+          "price": 49,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "elemental-bundle",
+      "name": "Elemental Series Bundle",
+      "cardName": "Elemental Bundle",
+      "series": "Elemental Series",
+      "seriesKey": "elemental",
+      "blend": "The Complete Set",
+      "desc": "Indulge in the complete Elemental Series Bundle – a versatile collection perfect for any occasion.",
+      "blurb": "Indulge in the complete Elemental Series Bundle – a versatile collection perfect for any occasion.",
+      "notes": "earth · water · fire · air",
+      "badge": null,
+      "plate": null,
+      "img": "/img/RTPMK36SENIFY62UZDUYKPHG?w=1200",
+      "thumb": "/img/RTPMK36SENIFY62UZDUYKPHG?w=640",
+      "sizes": [
+        {
+          "vid": "C3WME4JW37YIAJ453CIVIT2U",
+          "label": "8ml Set (4)",
+          "price": 119,
+          "soldOut": false
+        },
+        {
+          "vid": "CIOL45R6G37TBUWS7Q5MIO7V",
+          "label": "10ml Set (4)",
+          "price": 149,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "signature",
+      "name": "Zella Blend",
+      "cardName": "Zella Blend",
+      "series": "Signature Series",
+      "seriesKey": "signature",
+      "blend": "The Original Formula",
+      "desc": "Introducing Zella's Signature Blend - a custom blend developed by and named after our founder herself! A harmonious oil blend crafted for the adventurous souls born under the sign of the Archer. Immerse yourself in the energetic fusion of uplifting citrus, peppermint, lavender, patchouli, basil essential oils with a warm, clean base of amber oil encapsulating the dynamic and optimistic nature of Sagittarius. The Zella Blend is designed to amplify the free-spirited essence of our beloved Sagittarians, promoting positivity, curiosity, and a sense of exploration. We invite you to embrace your divine energy and shoot for the stars with boundless enthusiasm. Adventure awaits with every drop.",
+      "blurb": "A custom blend developed by and named after our founder herself.",
+      "notes": "citrus · peppermint · lavender · patchouli · basil",
+      "badge": "The Original",
+      "plate": null,
+      "img": "/img/XMJ7Y4CFBMTO5DSSM6TOX2Y4?w=1200",
+      "thumb": "/img/XMJ7Y4CFBMTO5DSSM6TOX2Y4?w=640",
+      "sizes": [
+        {
+          "vid": "V3BNSZ46UO4VPHYXNR4PMD7H",
+          "label": "8ml Roller",
+          "price": 39,
+          "soldOut": false
+        },
+        {
+          "vid": "DWRNLQTWLBCWY54E6EH2TEAF",
+          "label": "10ml Roller",
+          "price": 49,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "signature-bundle",
+      "name": "Zella Blend Bundle",
+      "cardName": "Signature Bundle",
+      "series": "Signature Series",
+      "seriesKey": "signature",
+      "blend": "Four Bottles",
+      "desc": "Four bottles of the original Zella Blend — the Signature Series in a set.",
+      "blurb": "Four bottles of the original Zella Blend.",
+      "notes": "four bottles · one blend",
+      "badge": null,
+      "plate": null,
+      "img": "/img/ORAMUNHXBKRI6RBW6KV74LBV?w=1200",
+      "thumb": "/img/ORAMUNHXBKRI6RBW6KV74LBV?w=640",
+      "sizes": [
+        {
+          "vid": "RE3A7VRVCBKCCM7PR24XHSH5",
+          "label": "8ml Set (4)",
+          "price": 119,
+          "soldOut": false
+        },
+        {
+          "vid": "WKY3QS7N7W4ZPDM6RQFARQEN",
+          "label": "10ml Set (4)",
+          "price": 149,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "body-oil",
+      "name": "Body + Massage Oil",
+      "cardName": "Body + Massage Oil",
+      "series": "Body & Home",
+      "seriesKey": "body",
+      "blend": "Nourish the Temple",
+      "desc": "Nourish, hydrate, and protect your skin barrier with Zella's BODY + MASSAGE OIL. This luxurious blend of natural oils is hand-crafted with the finest ingredients, including jojoba oil, Vitamin E, coconut oil, olive oil, and argan oil.",
+      "blurb": "Nourish, hydrate, and protect your skin barrier.",
+      "notes": "jojoba · vitamin e · coconut · olive · argan",
+      "badge": null,
+      "plate": null,
+      "img": "/img/WVF22QTXND6PJS6I5H36G7QS?w=1200",
+      "thumb": "/img/WVF22QTXND6PJS6I5H36G7QS?w=640",
+      "sizes": [
+        {
+          "vid": "LWO7BQL27KB3T7GMU6GZVY6V",
+          "label": "2oz Bottle",
+          "price": 29,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "spray",
+      "name": "Zella Spray",
+      "cardName": "Zella Spray",
+      "series": "Body & Home",
+      "seriesKey": "body",
+      "blend": "Room · Body · Linen",
+      "desc": "Experience a touch of luxury with Zella's refreshing Spray. Perfect as a refreshing room spray, body spray, or linen spray to accent your space.",
+      "blurb": "Experience a touch of luxury with Zella’s refreshing Spray.",
+      "notes": "2 oz · your choice of blend",
+      "badge": null,
+      "plate": {
+        "mark": "Spray",
+        "sub": "Room · Body · Linen"
+      },
+      "img": "",
+      "thumb": "",
+      "sizes": [
+        {
+          "vid": "M4QVARPZK5B266LXQZIW3QOG",
+          "label": "2oz Spray",
+          "price": 18,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "diffuser",
+      "name": "Custom Diffuser Oil",
+      "cardName": "Custom Diffuser Oil",
+      "series": "Body & Home",
+      "seriesKey": "body",
+      "blend": "Made to Order",
+      "desc": "A custom diffuser oil, made to order in two sizes.",
+      "blurb": "A custom diffuser oil, made to order in two sizes.",
+      "notes": "small or large · made to order",
+      "badge": null,
+      "plate": {
+        "mark": "Diffuser",
+        "sub": "Custom · Small & Large"
+      },
+      "img": "",
+      "thumb": "",
+      "sizes": [
+        {
+          "vid": "2LUQSBOLJFYBM7OQDRJPXVN3",
+          "label": "Small",
+          "price": 29,
+          "soldOut": false
+        },
+        {
+          "vid": "C6NT4PPVO77K2VZYDWEOHJSL",
+          "label": "Large",
+          "price": 39,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "halloween",
+      "name": "Halloween Potion",
+      "cardName": "Halloween Potion",
+      "series": "Seasonal",
+      "seriesKey": "seasonal",
+      "blend": "Enchanted Potion",
+      "desc": "This enchanted potion is a blend of woodsy and spicy oils to get you in the spooky Halloween spirit! Infused with patchouli, vanilla, agarwood, sandalwood, hinoki, clove, and cinnamon.",
+      "blurb": "An enchanted blend of woodsy and spicy oils to get you in the spooky Halloween spirit.",
+      "notes": "patchouli · vanilla · agarwood · hinoki · clove · cinnamon",
+      "badge": "Seasonal",
+      "plate": null,
+      "img": "/img/DK7WYQJSGT2EW66DDOEUEQZP?w=1200",
+      "thumb": "/img/DK7WYQJSGT2EW66DDOEUEQZP?w=640",
+      "sizes": [
+        {
+          "vid": "3LPXL4V4QJCLGJYC2KLOGRS2",
+          "label": "8ml Roller",
+          "price": 18,
+          "soldOut": false
+        },
+        {
+          "vid": "LFRZTHKUVVZ5B52YMPVSER7S",
+          "label": "10ml Roller",
+          "price": 23,
+          "soldOut": false
+        },
+        {
+          "vid": "67AZZTF2K3RTTEW5AV5Z6Z34",
+          "label": "2oz Spray",
+          "price": 18,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "yuletide",
+      "name": "Yuletide Spice Spray",
+      "cardName": "Yuletide Spice Spray",
+      "series": "Seasonal",
+      "seriesKey": "seasonal",
+      "blend": "Warm Spice",
+      "desc": "Yuletide Spice Spray — a 2 oz room, body, and linen spray for the season.",
+      "blurb": "Warm spice for the darkest, brightest weeks of the year.",
+      "notes": "2 oz spray",
+      "badge": "Seasonal",
+      "plate": null,
+      "img": "/img/OAQCWCOO5JJF6YPKHWZHS47W?w=1200",
+      "thumb": "/img/OAQCWCOO5JJF6YPKHWZHS47W?w=640",
+      "sizes": [
+        {
+          "vid": "ALSKIPEWYSJH5NRHZCEUGYUM",
+          "label": "2oz Spray",
+          "price": 18,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "spiced-fir",
+      "name": "Spiced Fir Spray",
+      "cardName": "Spiced Fir Spray",
+      "series": "Seasonal",
+      "seriesKey": "seasonal",
+      "blend": "Evergreen & Spice",
+      "desc": "Spiced Fir Spray — 2 oz.",
+      "blurb": "Evergreen and spice — the smell of a room made ready.",
+      "notes": "2 oz spray",
+      "badge": "Seasonal",
+      "plate": null,
+      "img": "/img/YWUXVRCFUB7QOURWBE6BWUEK?w=1200",
+      "thumb": "/img/YWUXVRCFUB7QOURWBE6BWUEK?w=640",
+      "sizes": [
+        {
+          "vid": "NPVTDPUJPF37YGPR7YEPSHOQ",
+          "label": "2oz Spray",
+          "price": 18,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "i-smell-snow",
+      "name": "I Smell Snow",
+      "cardName": "I Smell Snow",
+      "series": "Seasonal",
+      "seriesKey": "seasonal",
+      "blend": "First Snowfall",
+      "desc": "I Smell Snow — a winter roller blend for the hush just before the first flakes fall. Small-batch and hand-labeled for the season.",
+      "blurb": "A winter roller for the hush just before the first flakes fall.",
+      "notes": "8 ml or 10 ml roller",
+      "badge": "Seasonal",
+      "plate": null,
+      "img": "/img/BO2NHOCFSLFNEXPWXOSJECO5?w=1200",
+      "thumb": "/img/BO2NHOCFSLFNEXPWXOSJECO5?w=640",
+      "sizes": [
+        {
+          "vid": "BA3SMUDN3JMULABUXS4KGX24",
+          "label": "8ml Roller",
+          "price": 39,
+          "soldOut": false
+        },
+        {
+          "vid": "L2FPCKIQBGB5SUHIVJJTEAC5",
+          "label": "10ml Roller",
+          "price": 49,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "i-smell-snow-spray",
+      "name": "I Smell Snow Spray",
+      "cardName": "I Smell Snow Spray",
+      "series": "Seasonal",
+      "seriesKey": "seasonal",
+      "blend": "First Snowfall",
+      "desc": "I Smell Snow Spray — a 2 oz room, body, and linen spray for the season.",
+      "blurb": "The same first-snow feeling, for the room, the body, the linens.",
+      "notes": "2 oz spray",
+      "badge": "Seasonal",
+      "plate": null,
+      "img": "/img/24W2JWOKNQSJ6K3HPWLYSVP3?w=1200",
+      "thumb": "/img/24W2JWOKNQSJ6K3HPWLYSVP3?w=640",
+      "sizes": [
+        {
+          "vid": "LFP22QCSEI4ZITRQOHXCCTK7",
+          "label": "2oz Spray",
+          "price": 18,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    },
+    {
+      "id": "experience",
+      "name": "The Zella Experience",
+      "cardName": "The Zella Experience",
+      "series": "Create",
+      "seriesKey": "bespoke",
+      "blend": "In Person, By Appointment",
+      "desc": "Reserve your time with Zella herself. She will guide you through a casual conversation and curate a custom 10 ml blend unique to Y O U in this time and space.",
+      "blurb": "Reserve your time with Zella herself — a casual conversation, and a custom 10 ml blend.",
+      "notes": "in person · by appointment",
+      "badge": null,
+      "plate": null,
+      "img": "/img/6TTQNOFZ4DQAVJ4X6LLEYNAV?w=1200",
+      "thumb": "/img/6TTQNOFZ4DQAVJ4X6LLEYNAV?w=640",
+      "sizes": [
+        {
+          "vid": "OKQIYO7TKF3HO4UUZT3HIHMT",
+          "label": "The Experience",
+          "price": 100,
+          "soldOut": false
+        },
+        {
+          "vid": "S3K444FVCIHOK5OX64T2RM2L",
+          "label": "Extended",
+          "price": 150,
+          "soldOut": false
+        }
+      ],
+      "soldOut": false
+    }
+  ],
+  "series": [
+    {
+      "key": "elemental",
+      "label": "Elemental",
+      "title": "Elemental Series",
+      "count": 5
+    },
+    {
+      "key": "signature",
+      "label": "Signature",
+      "title": "Signature Series",
+      "count": 2
+    },
+    {
+      "key": "body",
+      "label": "Body & Home",
+      "title": "Body & Home",
+      "count": 3
+    },
+    {
+      "key": "seasonal",
+      "label": "Seasonal",
+      "title": "Seasonal",
+      "count": 5
+    },
+    {
+      "key": "bespoke",
+      "label": "Create",
+      "title": "Create",
+      "count": 2
+    }
+  ],
+  "images": {
+    "NNKEX7E76TKECSAUNKGVKJHL": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ae74d76d57df9472afbcdad7cf1fbfef5b170d92/original.jpeg",
+    "HZQOVVJ4OXY5B7CDAEUKCLXO": "https://items-images-production.s3.us-west-2.amazonaws.com/files/1dd973096ee67c780f2c29aad44f0d3aac23b6ad/original.jpeg",
+    "YG2HA7KOMRUFMM7VVZQOCZ7W": "https://items-images-production.s3.us-west-2.amazonaws.com/files/890adfe01ce1d362231b13d577a1fccf27f204ab/original.jpeg",
+    "4ENO5YVIQJU2C7H5BRSOPHLD": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8092a72f950e2a4008c935ed447d8587bc7d1adc/original.jpeg",
+    "RTPMK36SENIFY62UZDUYKPHG": "https://items-images-production.s3.us-west-2.amazonaws.com/files/6166731a034a2265547af0d093b3706c6b59a1d6/original.jpeg",
+    "XMJ7Y4CFBMTO5DSSM6TOX2Y4": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b2f23fae43204164f17a37d4a274af63afd70d5b/original.jpeg",
+    "ORAMUNHXBKRI6RBW6KV74LBV": "https://items-images-production.s3.us-west-2.amazonaws.com/files/1da92f15e9b5c26b5eda5808f16abc678db467f9/original.jpeg",
+    "WVF22QTXND6PJS6I5H36G7QS": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e3627612794b3f1cfc4b57a656bf55db11682cf8/original.jpeg",
+    "DK7WYQJSGT2EW66DDOEUEQZP": "https://items-images-production.s3.us-west-2.amazonaws.com/files/97d741b4988f9a7750684c852d4795d7e8be8c3f/original.jpeg",
+    "OAQCWCOO5JJF6YPKHWZHS47W": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f68e5ceb32eb8864eb687a18272972685b08421d/original.jpeg",
+    "YWUXVRCFUB7QOURWBE6BWUEK": "https://items-images-production.s3.us-west-2.amazonaws.com/files/837aa8cb2dd84fb8466762d461c85b301d04fb55/original.jpeg",
+    "BO2NHOCFSLFNEXPWXOSJECO5": "https://items-images-production.s3.us-west-2.amazonaws.com/files/10780633e12723eadb8a7eba861226a373514ba6/original.jpeg",
+    "24W2JWOKNQSJ6K3HPWLYSVP3": "https://items-images-production.s3.us-west-2.amazonaws.com/files/241ab47f80157b124c5d3e625c8548119a89fbc2/original.jpeg",
+    "6TTQNOFZ4DQAVJ4X6LLEYNAV": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3739c5375a18e9330e21479f07f3ed2c54a036b3/original.jpeg"
+  },
+  "updatedAt": "2026-12-11T12:05:22.213Z"
+}

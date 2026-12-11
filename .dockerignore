@@ -9,3 +9,4 @@ scripts
 npm-debug.log
 Dockerfile
 .dockerignore
+test

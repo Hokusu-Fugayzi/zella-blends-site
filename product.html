@@ -172,13 +172,21 @@
   </aside>
 
   <div class="toast" id="toast"></div>
+  <!--zella:catalog-->
   <script src="assets/site.js"></script>
   <script>
     (function () {
       const params = new URLSearchParams(location.search);
-      const id = params.get('id') || 'signature';
-      const p = PRODUCTS[id] || PRODUCTS.signature;
-      let sizeIdx = 0, quantity = 1;
+      // Products come from the Square catalog the server put on the page.
+      const listed = (window.ZELLA_CATALOG && window.ZELLA_CATALOG.products) || [];
+      const asked = params.get('id');
+      const id = PRODUCTS[asked] ? asked
+        : PRODUCTS.signature ? 'signature'
+        : listed.length ? listed[0].id : null;
+      if (!id) { location.replace('products.html'); return; }
+      const p = PRODUCTS[id];
+      // Open on the first size that can actually be bought.
+      let sizeIdx = Math.max(0, p.sizes.findIndex(s => !s.soldOut)), quantity = 1;
 
       document.title = p.name + ' — Zella Blends';
       // Products without a photograph get a typographic plate instead of a
@@ -213,6 +221,7 @@
         const sub = subscribePrice(base);
         document.getElementById('p-price').textContent =
           '$' + (mode === 'sub' ? sub.toFixed(2) + ' / month' : base.toFixed(2));
+        paintStock();
         document.getElementById('ap-format').textContent = p.sizes[sizeIdx].label;
         document.getElementById('pb-price').textContent =
           p.sizes[sizeIdx].label + ' · $' + (mode === 'sub' ? sub : base).toFixed(2);
@@ -223,23 +232,33 @@
         }
       }
 
+      function buyLabel() {
+        if (p.sizes[sizeIdx].soldOut) return 'Sold Out';
+        return mode === 'sub' ? 'Subscribe Monthly' : 'Add to Ritual';
+      }
+      function paintStock() {
+        const out = !!p.sizes[sizeIdx].soldOut;
+        const main = document.querySelector('#pdp .btn.solid');
+        const pinned = document.getElementById('pb-btn');
+        main.disabled = pinned.disabled = out;
+        main.textContent = buyLabel();
+        pinned.textContent = out ? 'Sold Out' : mode === 'sub' ? 'Subscribe' : 'Add to Ritual';
+      }
+
       if (canSubscribe) {
         document.querySelectorAll('#p-mode .mode').forEach(el => {
           el.addEventListener('click', () => {
             mode = el.dataset.mode;
             document.querySelectorAll('#p-mode .mode').forEach(x => x.classList.remove('selected'));
             el.classList.add('selected');
-            const label = mode === 'sub' ? 'Subscribe Monthly' : 'Add to Ritual';
-            document.querySelector('#pdp .btn.solid').textContent = label;
-            document.getElementById('pb-btn').textContent = mode === 'sub' ? 'Subscribe' : label;
             paintPrice();
           });
         });
       }
       p.sizes.forEach((s, i) => {
         const b = document.createElement('button');
-        b.className = 'size-option' + (i === 0 ? ' selected' : '');
-        b.textContent = s.label;
+        b.className = 'size-option' + (i === sizeIdx ? ' selected' : '') + (s.soldOut ? ' sold-out' : '');
+        b.textContent = s.label + (s.soldOut ? ' · Sold out' : '');
         b.onclick = () => {
           sizeIdx = i;
           sizesWrap.querySelectorAll('.size-option').forEach(x => x.classList.remove('selected'));
@@ -281,17 +300,18 @@
       };
       window.pdpAdd = function () {
         const size = p.sizes[sizeIdx];
+        if (size.soldOut) return;
         const isSub = mode === 'sub' && canSubscribe;
         const price = isSub ? subscribePrice(size.price) : size.price;
 
         // A monthly line and a one-off line of the same bottle are separate
         // items — merging them would silently change what someone is buying.
         const existing = cart.find(i =>
-          i.id === id && i.sizeIdx === sizeIdx && !!i.recurring === isSub);
+          i.vid === size.vid && !!i.recurring === isSub);
 
         if (existing) existing.qty += quantity;
         else cart.push({
-          id, name: p.name, series: p.series, img: p.img,
+          id, vid: size.vid, name: p.name, series: p.series, img: p.thumb || p.img,
           size: size.label, price, sizeIdx, qty: quantity,
           recurring: isSub,
           metaLine: isSub ? size.label + ' · Every month' : null

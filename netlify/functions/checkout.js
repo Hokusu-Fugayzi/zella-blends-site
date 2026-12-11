@@ -1,5 +1,6 @@
 import crypto from "node:crypto";
-import { VARIATIONS, BESPOKE_PRICE_CENTS, squareFetch } from "../../lib/square.js";
+import { BESPOKE_PRICE_CENTS, squareFetch } from "../../lib/square.js";
+import { getCatalog } from "../../lib/catalog.js";
 
 const MAX_LINES = 25;
 const MAX_QTY = 20;
@@ -20,9 +21,14 @@ function bespokeNote(recipe = {}) {
     .slice(0, 2000);
 }
 
-// Builds Square order line items from the storefront cart. Catalog prices
-// come from Square, never from the browser.
-function buildLineItems(items) {
+// The bag holds something that can no longer be bought; the message is safe
+// to show the shopper.
+class Unavailable extends Error {}
+
+// Builds Square order line items from the storefront cart. Only variations
+// in the live storefront catalog can be bought, and prices come from Square,
+// never from the browser.
+function buildLineItems(items, catalog) {
   if (!Array.isArray(items) || items.length === 0 || items.length > MAX_LINES) {
     throw new Error("Cart is empty or too large");
   }
@@ -48,9 +54,16 @@ function buildLineItems(items) {
       };
     }
 
-    const variationId = VARIATIONS[id]?.[Number(item.sizeIdx)];
-    if (!variationId) throw new Error(`Unknown product: ${clip(id, 40)}`);
-    return { catalog_object_id: variationId, quantity: String(qty) };
+    const entry = catalog.variations.get(String(item?.variationId ?? ""));
+    if (!entry) {
+      throw new Unavailable(
+        "Something in your bag is no longer available. Refresh the page and try again."
+      );
+    }
+    if (entry.size.soldOut) {
+      throw new Unavailable(`${entry.product.name} (${entry.size.label}) is sold out.`);
+    }
+    return { catalog_object_id: entry.size.vid, quantity: String(qty) };
   });
 }
 
@@ -64,11 +77,22 @@ export default async (req, context) => {
     return Response.json({ error: "Square credentials not configured" }, { status: 500 });
   }
 
+  let catalog;
+  try {
+    catalog = await getCatalog();
+  } catch (err) {
+    console.error("checkout catalog error", err.message);
+    return Response.json({ error: "Could not start checkout" }, { status: 502 });
+  }
+
   let lineItems;
   try {
     const body = await req.json();
-    lineItems = buildLineItems(body?.items);
+    lineItems = buildLineItems(body?.items, catalog);
   } catch (err) {
+    if (err instanceof Unavailable) {
+      return Response.json({ error: err.message, code: "unavailable" }, { status: 409 });
+    }
     return Response.json({ error: err.message || "Invalid cart" }, { status: 400 });
   }
 

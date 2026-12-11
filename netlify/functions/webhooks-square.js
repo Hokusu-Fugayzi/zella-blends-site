@@ -1,4 +1,5 @@
 import crypto from "node:crypto";
+import { invalidateCatalog } from "../../lib/catalog.js";
 
 export default async (req, context) => {
   if (req.method !== "POST") {
@@ -34,10 +35,14 @@ export default async (req, context) => {
 
   const event = JSON.parse(body);
 
-  // Phase 3: dispatch on event.type
-  //   payment.updated      → if status COMPLETED, fire Meta CAPI Purchase
-  //   inventory.count.updated → optional: invalidate any catalog cache
+  // Phase 3: payment.updated → if status COMPLETED, fire Meta CAPI Purchase
   console.log("square webhook", event.type, event.event_id);
+
+  // Something changed in Square: rebuild the shop on the next request
+  // instead of waiting out the cache.
+  if (event.type === "catalog.version.updated" || event.type === "inventory.count.updated") {
+    invalidateCatalog();
+  }
 
   return new Response("ok", { status: 200 });
 };

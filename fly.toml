@@ -1,5 +1,6 @@
 app = "zella-blends"
 primary_region = "iad"
+swap_size_mb = 512
 
 [build]
 
@@ -21,4 +22,6 @@ primary_region = "iad"
 [[vm]]
   cpu_kind = "shared"
   cpus = 1
-  memory_mb = 256
+  # Resizing Square's product photos (some are 26-megapixel originals) needs
+  # more than 256MB at peak.
+  memory_mb = 512
